@@ -129,7 +129,7 @@ export function renderAttackPane(root: HTMLElement): void {
 
     <section class="later-result" aria-labelledby="later-result-title">
       <p class="eyebrow">LATER RESULT &middot; CRYPTO 2015</p>
-      <h3 id="later-result-title">Full MISTY1 also fell, but only in theory</h3>
+      <h3 id="later-result-title">A theoretical result on full-round MISTY1</h3>
       <p>Yosuke Todo used the division property in an integral attack requiring 2<sup>63.58</sup> chosen plaintexts and about 2<sup>121</sup> work. It breaks the full cipher academically; it is not a practical attack.</p>
     </section>
 
@@ -195,7 +195,7 @@ export function renderAttackPane(root: HTMLElement): void {
       const kasumiVerdict = root.querySelector<HTMLElement>('#kasumi-attack-verdict')!
       const mistyVerdict = root.querySelector<HTMLElement>('#misty-attack-verdict')!
       kasumiVerdict.textContent = `${kasumi.matches ? '!' : '?'} ${kasumi.matches ? 'MATCH: distinguisher present' : 'Unexpected miss'} `
-      mistyVerdict.textContent = `${misty.matches ? '!' : '+'} ${misty.matches ? 'Unexpected match' : 'MISS: paper property absent'} `
+      mistyVerdict.textContent = `${misty.matches ? '!' : '+'} ${misty.matches ? 'Unexpected match' : 'MISS: selected control quartet did not match'} `
       kasumiVerdict.dataset.matches = String(kasumi.matches)
       mistyVerdict.dataset.matches = String(misty.matches)
       showStage(0)
