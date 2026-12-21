@@ -1,0 +1,10 @@
+[
+  {
+    "doi": "10.17487/RFC2994",
+    "citation": "H. Ohta, M. Matsui. A Description of the MISTY1 Encryption Algorithm. RFC 2994, 2000.",
+    "catalogId": null,
+    "checkedUtc": "2026-12-21",
+    "label": "MISTY1 specification",
+    "note": "The historical MISTY1 algorithm description; an Informational RFC."
+  }
+]

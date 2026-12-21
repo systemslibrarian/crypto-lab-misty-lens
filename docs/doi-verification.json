@@ -1,0 +1,28 @@
+{
+  "checkedUtc": "2026-12-21T14:41:12.072831+00:00",
+  "scope": "Bibliographic DOI, author and edition checks for defining constructions and secure-implementation standards. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims; rollout acceptance states unchanged.",
+  "records": [
+    {
+      "doi": "10.17487/RFC2994",
+      "crossrefDoi": "10.17487/rfc2994",
+      "title": "A Description of the MISTY1 Encryption Algorithm",
+      "crossrefTitle": [
+        "A Description of the MISTY1 Encryption Algorithm"
+      ],
+      "authors": [
+        "H. Ohta",
+        "M. Matsui"
+      ],
+      "year": 2000,
+      "publisher": "RFC Editor",
+      "venue": "RFC 2994",
+      "crossrefPages": null,
+      "officialSource": "https://www.rfc-editor.org/info/rfc2994",
+      "crossrefSource": "https://api.crossref.org/works/10.17487/RFC2994",
+      "catalogId": null,
+      "catalogRowAtCheck": null,
+      "citation": "H. Ohta, M. Matsui. A Description of the MISTY1 Encryption Algorithm. RFC 2994, 2000.",
+      "catalogSearchNote": "No matching row returned by bounded searches of the DOI and defining title across all catalog rows. Publisher metadata is verified; catalog identity remains unresolved."
+    }
+  ]
+}
