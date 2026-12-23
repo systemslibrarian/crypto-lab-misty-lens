@@ -23,7 +23,7 @@ test('both cipher claims are backed by their rendered known answers', async ({ p
 })
 
 test('the displayed quartet difference is independently recomputed', async ({ page }) => {
-  await page.getByRole('tab', { name: '3. The Attack' }).click()
+  await page.getByRole('tab', { name: 'The Attack' }).click()
 
   const plaintextC = (await page.locator('#flow-pc').textContent())!.split(' ')[1]!
   const plaintextD = (await page.locator('#flow-pd').textContent())!.split(' ')[1]!
@@ -42,7 +42,7 @@ test('the displayed quartet difference is independently recomputed', async ({ pa
 })
 
 test('an invalid key relation fails closed and retires the result', async ({ page }) => {
-  await page.getByRole('tab', { name: '3. The Attack' }).click()
+  await page.getByRole('tab', { name: 'The Attack' }).click()
   await expect(page.locator('#attack-results')).toBeVisible()
 
   await page.getByRole('radio', { name: 'Break one bit' }).check()
@@ -56,7 +56,7 @@ test('an invalid key relation fails closed and retires the result', async ({ pag
 })
 
 test('the related-key limitation stays visible with the successful fixture', async ({ page }) => {
-  await page.getByRole('tab', { name: '3. The Attack' }).click()
+  await page.getByRole('tab', { name: 'The Attack' }).click()
   await expect(page.locator('#kasumi-attack-verdict')).toContainText('MATCH: distinguisher present')
   await expect(page.locator('#negative-claim')).toBeVisible()
   await expect(page.locator('#negative-claim')).toContainText('Deployed A5/3 does not expose that related-key oracle')
@@ -66,7 +66,7 @@ test('the related-key limitation stays visible with the successful fixture', asy
 test('hidden tabpanels stay hidden until their real tabs are selected', async ({ page }) => {
   await expect(page.locator('#panel-diff')).toBeHidden()
   await expect(page.locator('#panel-attack')).toBeHidden()
-  await page.getByRole('tab', { name: '2. The Diff' }).click()
+  await page.getByRole('tab', { name: 'The Diff' }).click()
   await expect(page.locator('#panel-ciphers')).toBeHidden()
   await expect(page.locator('#panel-diff')).toBeVisible()
 })

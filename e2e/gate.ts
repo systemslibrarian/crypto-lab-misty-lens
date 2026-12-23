@@ -85,7 +85,7 @@ export async function boot(page: Page): Promise<void> {
   await expect(page.locator('#app')).toHaveCount(1)
   await expect(page.locator('[data-theme-toggle], #theme-toggle, #themeToggle')).toHaveCount(0)
 
-  await expect(page.getByRole('tab', { name: '1. The Two Ciphers' })).toHaveAttribute('aria-selected', 'true')
+  await expect(page.getByRole('tab', { name: 'The Two Ciphers' })).toHaveAttribute('aria-selected', 'true')
   await expect(page.locator('[data-kat="misty1"]')).toContainText('2/2 KATs match')
   await expect(page.locator('[data-kat="kasumi"]')).toContainText('4/4 KATs match')
   await expect(page.locator('[data-testid="misty-output"]')).toHaveText('8b1da5f56ab3d07c')
@@ -168,7 +168,7 @@ export async function driveAllStates(page: Page, viewportLabel: string): Promise
   await expect(page.locator('[data-testid="misty-output"]')).toHaveText('0123456789abcdef')
   await scanAt('decrypt mode with RFC ciphertext')
 
-  await openTab(page, '2. The Diff', '#panel-diff')
+  await openTab(page, 'The Diff', '#panel-diff')
   await expect(page.locator('.component-block[aria-pressed="true"]')).toHaveCount(2)
   await scanAt('diff key schedule selected')
 
@@ -180,7 +180,7 @@ export async function driveAllStates(page: Page, viewportLabel: string): Promise
   await expect(page.locator('#diff-inspector-title')).toHaveText('FL moved and gained one-bit rotations')
   await scanAt('diff FL selected')
 
-  await openTab(page, '3. The Attack', '#panel-attack')
+  await openTab(page, 'The Attack', '#panel-attack')
   await expect(page.locator('#kasumi-attack-verdict')).toHaveAttribute('data-matches', 'true')
   await expect(page.locator('#misty-attack-verdict')).toHaveAttribute('data-matches', 'false')
   await expect(page.locator('#negative-claim')).toBeVisible()
@@ -213,7 +213,7 @@ export async function driveAllStates(page: Page, viewportLabel: string): Promise
 
   await page.getByRole('button', { name: 'Run seven rounds' }).hover()
   await scanAt('primary action hovered')
-  await page.getByRole('tab', { name: '3. The Attack' }).focus()
+  await page.getByRole('tab', { name: 'The Attack' }).focus()
   await scanAt('active tab focused')
 }
 

@@ -24,7 +24,13 @@ function selectTab(key: PanelKey): void {
 }
 
 tabs.forEach((tab, index) => {
-  tab.addEventListener('click', () => selectTab(tab.dataset.panel as PanelKey))
+  tab.addEventListener('click', () => {
+    const key = tab.dataset.panel as PanelKey
+    selectTab(key)
+    // A click shows the panel from its top, just under the sticky top bar (the
+    // panel's scroll-margin-top). Arrow keys keep the focused tab in view instead.
+    panel(key).scrollIntoView({ block: 'start' })
+  })
   tab.addEventListener('keydown', (event) => {
     let next = -1
     if (event.key === 'ArrowRight') next = (index + 1) % tabs.length
