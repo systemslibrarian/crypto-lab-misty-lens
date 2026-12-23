@@ -43,7 +43,8 @@
       },
       "citation": "Mitsuru Matsui. New block encryption algorithm MISTY. Fast Software Encryption (FSE ’97), Lecture Notes in Computer Science, pp. 54–68, 1997.",
       "checkedUtc": "2026-12-23",
-      "metadataSource": "https://api.openalex.org/works/doi:10.1007/bfb0052334"
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/bfb0052334",
+      "noteBasis": "OpenAlex has no abstract for this DOI or for another version of the paper, so the note states only what the title and this lab's own text say."
     },
     {
       "doi": "10.1007/3-540-48519-8_12",
@@ -64,7 +65,8 @@
       },
       "citation": "David Wagner. The Boomerang Attack. Fast Software Encryption (FSE ’99), Lecture Notes in Computer Science, pp. 156–170, 1999.",
       "checkedUtc": "2026-12-23",
-      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-48519-8_12"
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-48519-8_12",
+      "noteBasis": "OpenAlex has no abstract for this DOI or for another version of the paper, so the note states only what the title and this lab's own text say."
     },
     {
       "doi": "10.1007/11593447_24",
@@ -87,7 +89,8 @@
       },
       "citation": "Eli Biham, Orr Dunkelman, Nathan Keller. A Related-Key Rectangle Attack on the Full KASUMI. Advances in Cryptology – ASIACRYPT 2005, Lecture Notes in Computer Science, pp. 443–461, 2005.",
       "checkedUtc": "2026-12-23",
-      "metadataSource": "https://api.openalex.org/works/doi:10.1007/11593447_24"
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/11593447_24",
+      "noteBasis": "OpenAlex has no abstract for this DOI or for another version of the paper, so the note states only what the title and this lab's own text say."
     },
     {
       "doi": "10.1007/s00145-013-9154-9",
@@ -113,7 +116,8 @@
       "metadataSource": "https://api.openalex.org/works/doi:10.1007/s00145-013-9154-9",
       "volume": "27",
       "issue": "4",
-      "yearNote": "OpenAlex gives publication_date 2013-07-09 (online first); the citation uses the year of volume 27, issue 4, which the catalog row also records (2014). Journal version of the CRYPTO 2010 paper 10.1007/978-3-642-14623-7_21 that the Attack exhibit cites."
+      "yearNote": "OpenAlex gives publication_date 2013-07-09 (online first); the citation uses the year of volume 27, issue 4, which the catalog row also records (2014). Journal version of the CRYPTO 2010 paper 10.1007/978-3-642-14623-7_21 that the Attack exhibit cites.",
+      "noteBasis": "OpenAlex has no abstract for this DOI; the note follows the abstract of the 2010 ePrint version of the same paper (OpenAlex W2407455818, 'A Practical-Time Attack on the A5/3 Cryptosystem Used in Third Generation GSM Telephony', same three authors)."
     },
     {
       "doi": "10.1007/s00145-016-9240-x",
@@ -137,7 +141,8 @@
       "metadataSource": "https://api.openalex.org/works/doi:10.1007/s00145-016-9240-x",
       "volume": "30",
       "issue": "3",
-      "yearNote": "OpenAlex gives publication_date 2016-08-25 (online first) and the catalog row records 2015, the year of the CRYPTO 2015 paper 10.1007/978-3-662-47989-6_20 that the Attack exhibit cites; the citation uses the year of volume 30, issue 3."
+      "yearNote": "OpenAlex gives publication_date 2016-08-25 (online first) and the catalog row records 2015, the year of the CRYPTO 2015 paper 10.1007/978-3-662-47989-6_20 that the Attack exhibit cites; the citation uses the year of volume 30, issue 3. OpenAlex lists a volume 30 article first published 2017-01-18, so volume 30 runs into 2017; with one volume a year, as volume 27 is 2014 in the catalog, volume 30 is 2017.",
+      "noteBasis": "OpenAlex has no abstract for this DOI or for another version of the paper, so the note states only what the title and this lab's own text say."
     }
   ]
 }
