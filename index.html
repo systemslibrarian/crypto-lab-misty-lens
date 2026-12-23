@@ -95,16 +95,35 @@
 
 <section id="further-reading" aria-labelledby="further-reading-title">
     <h2 id="further-reading-title">Further reading</h2>
-    <p>Construction specifications and implementation references for the components named below.</p>
-    <ul>
+    <p>The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.</p>
+    <ul role="list">
+      <li><strong>Original MISTY paper.</strong> Mitsuru Matsui. New block encryption algorithm MISTY. Fast Software Encryption (FSE ’97), Lecture Notes in Computer Science, pp. 54–68, 1997. <a href="https://doi.org/10.1007/bfb0052334" target="_blank" rel="noopener noreferrer">doi:10.1007/bfb0052334</a>. The designer’s paper that introduced MISTY, a block cipher built for provable security against differential and linear cryptanalysis; it is the source of the security argument that the Diff exhibit shows does not carry over to KASUMI’s changed design.</li>
       <li><strong>MISTY1 specification.</strong> H. Ohta, M. Matsui. A Description of the MISTY1 Encryption Algorithm. RFC 2994, 2000. <a href="https://doi.org/10.17487/RFC2994" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC2994</a>. The historical MISTY1 algorithm description; an Informational RFC.</li>
+      <li><strong>Original boomerang attack.</strong> David Wagner. The Boomerang Attack. Fast Software Encryption (FSE ’99), Lecture Notes in Computer Science, pp. 156–170, 1999. <a href="https://doi.org/10.1007/3-540-48519-8_12" target="_blank" rel="noopener noreferrer">doi:10.1007/3-540-48519-8_12</a>. Introduces the boomerang: two short differentials, one through each half of the cipher, joined by quartets that go forward by encryption and come back by adaptive chosen-ciphertext decryption. The Attack exhibit runs a related-key form of this quartet: encrypt a plaintext pair, add a fixed difference to both ciphertexts, decrypt under the other two keys and check whether the input difference comes back.</li>
+      <li><strong>Earlier related-key attack on full KASUMI.</strong> Eli Biham, Orr Dunkelman, Nathan Keller. A Related-Key Rectangle Attack on the Full KASUMI. Advances in Cryptology – ASIACRYPT 2005, Lecture Notes in Computer Science, pp. 443–461, 2005. <a href="https://doi.org/10.1007/11593447_24" target="_blank" rel="noopener noreferrer">doi:10.1007/11593447_24</a>. A related-key rectangle attack, a form of the boomerang, on all eight rounds of KASUMI; read it before the 2010 paper to see the related-key weakness that paper later turned into a practical-time attack.</li>
+      <li><strong>Related-key sandwich attack on KASUMI.</strong> Orr Dunkelman, Nathan Keller, Adi Shamir. A Practical-Time Related-Key Attack on the KASUMI Cryptosystem Used in GSM and 3G Telephony. Journal of Cryptology 27(4), pp. 824–849, 2014. <a href="https://doi.org/10.1007/s00145-013-9154-9" target="_blank" rel="noopener noreferrer">doi:10.1007/s00145-013-9154-9</a>. Journal version of the CRYPTO 2010 paper this lab follows: a sandwich attack, a boomerang with an extra middle layer, gives a seven-round distinguisher under four related keys and extends it to key recovery on all eight rounds. The Attack exhibit runs that seven-round quartet, and the Diff exhibit traces the KASUMI changes it relies on.</li>
+      <li><strong>Integral attack on full MISTY1.</strong> Yosuke Todo. Integral Cryptanalysis on Full MISTY1. Journal of Cryptology 30(3), pp. 920–959, 2017. <a href="https://doi.org/10.1007/s00145-016-9240-x" target="_blank" rel="noopener noreferrer">doi:10.1007/s00145-016-9240-x</a>. Journal version of Todo’s CRYPTO 2015 paper: an integral attack on all eight rounds of MISTY1, found with the division property, that needs nearly the full codebook of chosen plaintexts. It is the theoretical result the Attack exhibit reports under Later result.</li>
     </ul>
   </section>
 
 <!-- END GENERATED FURTHER READING -->
 
-<footer class="scripture-footer">
-        <p class="footer-links">Related: <a href="https://systemslibrarian.github.io/crypto-lab-matsui-line/">Matsui Line</a> &middot; <a href="https://systemslibrarian.github.io/crypto-lab-biham-lens/">Biham Lens</a></p>
+      <!-- BEGIN GENERATED RELATED DEMOS -->
+
+<nav class="related-demos" aria-labelledby="related-demos-title">
+    <h2 id="related-demos-title">Related demos</h2>
+    <ul role="list">
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-return-path/">Return Path</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-matsui-line/">Matsui Line</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-biham-lens/">Biham Lens</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-feistel-forge/">Feistel Forge</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-air-stream/">Air Stream</a></li>
+    </ul>
+  </nav>
+
+<!-- END GENERATED RELATED DEMOS -->
+
+      <footer class="scripture-footer">
         <p>So whether you eat or drink or whatever you do, do it all for the glory of God. &mdash; 1 Corinthians 10:31</p>
       </footer>
     </div>

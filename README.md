@@ -57,10 +57,34 @@ npm run test:a11y
 
 The Vite development URL includes the project base path: `http://localhost:5173/crypto-lab-misty-lens/` when that port is available.
 
+## Further reading
+
+<!-- BEGIN GENERATED FURTHER READING -->
+
+The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.
+
+- **Original MISTY paper.** Mitsuru Matsui. New block encryption algorithm MISTY. Fast Software Encryption (FSE ’97), Lecture Notes in Computer Science, pp. 54–68, 1997. [doi:10.1007/bfb0052334](https://doi.org/10.1007/bfb0052334). The designer’s paper that introduced MISTY, a block cipher built for provable security against differential and linear cryptanalysis; it is the source of the security argument that the Diff exhibit shows does not carry over to KASUMI’s changed design.
+- **MISTY1 specification.** H. Ohta, M. Matsui. A Description of the MISTY1 Encryption Algorithm. RFC 2994, 2000. [doi:10.17487/RFC2994](https://doi.org/10.17487/RFC2994). The historical MISTY1 algorithm description; an Informational RFC.
+- **Original boomerang attack.** David Wagner. The Boomerang Attack. Fast Software Encryption (FSE ’99), Lecture Notes in Computer Science, pp. 156–170, 1999. [doi:10.1007/3-540-48519-8_12](https://doi.org/10.1007/3-540-48519-8_12). Introduces the boomerang: two short differentials, one through each half of the cipher, joined by quartets that go forward by encryption and come back by adaptive chosen-ciphertext decryption. The Attack exhibit runs a related-key form of this quartet: encrypt a plaintext pair, add a fixed difference to both ciphertexts, decrypt under the other two keys and check whether the input difference comes back.
+- **Earlier related-key attack on full KASUMI.** Eli Biham, Orr Dunkelman, Nathan Keller. A Related-Key Rectangle Attack on the Full KASUMI. Advances in Cryptology – ASIACRYPT 2005, Lecture Notes in Computer Science, pp. 443–461, 2005. [doi:10.1007/11593447_24](https://doi.org/10.1007/11593447_24). A related-key rectangle attack, a form of the boomerang, on all eight rounds of KASUMI; read it before the 2010 paper to see the related-key weakness that paper later turned into a practical-time attack.
+- **Related-key sandwich attack on KASUMI.** Orr Dunkelman, Nathan Keller, Adi Shamir. A Practical-Time Related-Key Attack on the KASUMI Cryptosystem Used in GSM and 3G Telephony. Journal of Cryptology 27(4), pp. 824–849, 2014. [doi:10.1007/s00145-013-9154-9](https://doi.org/10.1007/s00145-013-9154-9). Journal version of the CRYPTO 2010 paper this lab follows: a sandwich attack, a boomerang with an extra middle layer, gives a seven-round distinguisher under four related keys and extends it to key recovery on all eight rounds. The Attack exhibit runs that seven-round quartet, and the Diff exhibit traces the KASUMI changes it relies on.
+- **Integral attack on full MISTY1.** Yosuke Todo. Integral Cryptanalysis on Full MISTY1. Journal of Cryptology 30(3), pp. 920–959, 2017. [doi:10.1007/s00145-016-9240-x](https://doi.org/10.1007/s00145-016-9240-x). Journal version of Todo’s CRYPTO 2015 paper: an integral attack on all eight rounds of MISTY1, found with the division property, that needs nearly the full codebook of chosen plaintexts. It is the theoretical result the Attack exhibit reports under Later result.
+
+<!-- END GENERATED FURTHER READING -->
+
+The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
+
 ## Related Demos
 
-- [Matsui Line](https://systemslibrarian.github.io/crypto-lab-matsui-line/) — linear cryptanalysis, one of the attacks MISTY1 was designed to bound.
-- [Biham Lens](https://systemslibrarian.github.io/crypto-lab-biham-lens/) — differential cryptanalysis, the other half of that design goal.
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+- [Return Path](https://systemslibrarian.github.io/crypto-lab-return-path/)
+- [Matsui Line](https://systemslibrarian.github.io/crypto-lab-matsui-line/)
+- [Biham Lens](https://systemslibrarian.github.io/crypto-lab-biham-lens/)
+- [Feistel Forge](https://systemslibrarian.github.io/crypto-lab-feistel-forge/)
+- [Air Stream](https://systemslibrarian.github.io/crypto-lab-air-stream/)
+
+<!-- END GENERATED RELATED DEMOS -->
 
 ## Build & Verify
 
@@ -79,12 +103,3 @@ Single-block encryption and the pinned seven-round quartet complete synchronousl
 *One of the browser demos in the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
 
 *"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*
-## Further reading
-
-<!-- BEGIN GENERATED FURTHER READING -->
-
-- **MISTY1 specification.** H. Ohta, M. Matsui. A Description of the MISTY1 Encryption Algorithm. RFC 2994, 2000. [doi:10.17487/RFC2994](https://doi.org/10.17487/RFC2994). The historical MISTY1 algorithm description; an Informational RFC.
-
-<!-- END GENERATED FURTHER READING -->
-
-The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.

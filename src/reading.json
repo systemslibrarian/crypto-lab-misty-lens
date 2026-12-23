@@ -1,10 +1,50 @@
 [
   {
+    "label": "Original MISTY paper",
+    "citation": "Mitsuru Matsui. New block encryption algorithm MISTY. Fast Software Encryption (FSE ’97), Lecture Notes in Computer Science, pp. 54–68, 1997.",
+    "doi": "10.1007/bfb0052334",
+    "catalogId": "CM691",
+    "checkedUtc": "2026-12-23",
+    "note": "The designer’s paper that introduced MISTY, a block cipher built for provable security against differential and linear cryptanalysis; it is the source of the security argument that the Diff exhibit shows does not carry over to KASUMI’s changed design."
+  },
+  {
     "doi": "10.17487/RFC2994",
     "citation": "H. Ohta, M. Matsui. A Description of the MISTY1 Encryption Algorithm. RFC 2994, 2000.",
     "catalogId": null,
     "checkedUtc": "2026-12-21",
     "label": "MISTY1 specification",
     "note": "The historical MISTY1 algorithm description; an Informational RFC."
+  },
+  {
+    "label": "Original boomerang attack",
+    "citation": "David Wagner. The Boomerang Attack. Fast Software Encryption (FSE ’99), Lecture Notes in Computer Science, pp. 156–170, 1999.",
+    "doi": "10.1007/3-540-48519-8_12",
+    "catalogId": "CM685",
+    "checkedUtc": "2026-12-23",
+    "note": "Introduces the boomerang: two short differentials, one through each half of the cipher, joined by quartets that go forward by encryption and come back by adaptive chosen-ciphertext decryption. The Attack exhibit runs a related-key form of this quartet: encrypt a plaintext pair, add a fixed difference to both ciphertexts, decrypt under the other two keys and check whether the input difference comes back."
+  },
+  {
+    "label": "Earlier related-key attack on full KASUMI",
+    "citation": "Eli Biham, Orr Dunkelman, Nathan Keller. A Related-Key Rectangle Attack on the Full KASUMI. Advances in Cryptology – ASIACRYPT 2005, Lecture Notes in Computer Science, pp. 443–461, 2005.",
+    "doi": "10.1007/11593447_24",
+    "catalogId": "CL15895",
+    "checkedUtc": "2026-12-23",
+    "note": "A related-key rectangle attack, a form of the boomerang, on all eight rounds of KASUMI; read it before the 2010 paper to see the related-key weakness that paper later turned into a practical-time attack."
+  },
+  {
+    "label": "Related-key sandwich attack on KASUMI",
+    "citation": "Orr Dunkelman, Nathan Keller, Adi Shamir. A Practical-Time Related-Key Attack on the KASUMI Cryptosystem Used in GSM and 3G Telephony. Journal of Cryptology 27(4), pp. 824–849, 2014.",
+    "doi": "10.1007/s00145-013-9154-9",
+    "catalogId": "CL16491",
+    "checkedUtc": "2026-12-23",
+    "note": "Journal version of the CRYPTO 2010 paper this lab follows: a sandwich attack, a boomerang with an extra middle layer, gives a seven-round distinguisher under four related keys and extends it to key recovery on all eight rounds. The Attack exhibit runs that seven-round quartet, and the Diff exhibit traces the KASUMI changes it relies on."
+  },
+  {
+    "label": "Integral attack on full MISTY1",
+    "citation": "Yosuke Todo. Integral Cryptanalysis on Full MISTY1. Journal of Cryptology 30(3), pp. 920–959, 2017.",
+    "doi": "10.1007/s00145-016-9240-x",
+    "catalogId": "CL9789",
+    "checkedUtc": "2026-12-23",
+    "note": "Journal version of Todo’s CRYPTO 2015 paper: an integral attack on all eight rounds of MISTY1, found with the division property, that needs nearly the full codebook of chosen plaintexts. It is the theoretical result the Attack exhibit reports under Later result."
   }
 ]

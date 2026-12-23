@@ -23,6 +23,121 @@
       "catalogRowAtCheck": null,
       "citation": "H. Ohta, M. Matsui. A Description of the MISTY1 Encryption Algorithm. RFC 2994, 2000.",
       "catalogSearchNote": "No matching row returned by bounded searches of the DOI and defining title across all catalog rows. Publisher metadata is verified; catalog identity remains unresolved."
+    },
+    {
+      "doi": "10.1007/bfb0052334",
+      "title": "New block encryption algorithm MISTY",
+      "authors": [
+        "Mitsuru Matsui"
+      ],
+      "year": 1997,
+      "publisher": "Springer Science+Business Media",
+      "venue": "Fast Software Encryption (FSE ’97), Lecture Notes in Computer Science",
+      "pages": "54–68",
+      "catalogId": "CM691",
+      "catalogRowAtCheck": {
+        "id": "CM691",
+        "year": "1997",
+        "title": "New block encryption algorithm MISTY",
+        "firstAuthor": "Mitsuru Matsui"
+      },
+      "citation": "Mitsuru Matsui. New block encryption algorithm MISTY. Fast Software Encryption (FSE ’97), Lecture Notes in Computer Science, pp. 54–68, 1997.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/bfb0052334"
+    },
+    {
+      "doi": "10.1007/3-540-48519-8_12",
+      "title": "The Boomerang Attack",
+      "authors": [
+        "David A. Wagner"
+      ],
+      "year": 1999,
+      "publisher": "Springer Science+Business Media",
+      "venue": "Fast Software Encryption (FSE ’99), Lecture Notes in Computer Science",
+      "pages": "156–170",
+      "catalogId": "CM685",
+      "catalogRowAtCheck": {
+        "id": "CM685",
+        "year": "1999",
+        "title": "The Boomerang Attack",
+        "firstAuthor": "David Wagner"
+      },
+      "citation": "David Wagner. The Boomerang Attack. Fast Software Encryption (FSE ’99), Lecture Notes in Computer Science, pp. 156–170, 1999.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-48519-8_12"
+    },
+    {
+      "doi": "10.1007/11593447_24",
+      "title": "A Related-Key Rectangle Attack on the Full KASUMI",
+      "authors": [
+        "Eli Biham",
+        "Orr Dunkelman",
+        "Nathan Keller"
+      ],
+      "year": 2005,
+      "publisher": "Springer Science+Business Media",
+      "venue": "Advances in Cryptology – ASIACRYPT 2005, Lecture Notes in Computer Science",
+      "pages": "443–461",
+      "catalogId": "CL15895",
+      "catalogRowAtCheck": {
+        "id": "CL15895",
+        "year": "2005",
+        "title": "A Related-Key Rectangle Attack on the Full KASUMI",
+        "firstAuthor": "Eli Biham"
+      },
+      "citation": "Eli Biham, Orr Dunkelman, Nathan Keller. A Related-Key Rectangle Attack on the Full KASUMI. Advances in Cryptology – ASIACRYPT 2005, Lecture Notes in Computer Science, pp. 443–461, 2005.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/11593447_24"
+    },
+    {
+      "doi": "10.1007/s00145-013-9154-9",
+      "title": "A Practical-Time Related-Key Attack on the KASUMI Cryptosystem Used in GSM and 3G Telephony",
+      "authors": [
+        "Orr Dunkelman",
+        "Nathan Keller",
+        "Adi Shamir"
+      ],
+      "year": 2014,
+      "publisher": "Springer Science+Business Media",
+      "venue": "Journal of Cryptology",
+      "pages": "824–849",
+      "catalogId": "CL16491",
+      "catalogRowAtCheck": {
+        "id": "CL16491",
+        "year": "2014",
+        "title": "A Practical-Time Related-Key Attack on the KASUMI Cryptosystem Used in GSM and 3G Telephony",
+        "firstAuthor": "Orr Dunkelman"
+      },
+      "citation": "Orr Dunkelman, Nathan Keller, Adi Shamir. A Practical-Time Related-Key Attack on the KASUMI Cryptosystem Used in GSM and 3G Telephony. Journal of Cryptology 27(4), pp. 824–849, 2014.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/s00145-013-9154-9",
+      "volume": "27",
+      "issue": "4",
+      "yearNote": "OpenAlex gives publication_date 2013-07-09 (online first); the citation uses the year of volume 27, issue 4, which the catalog row also records (2014). Journal version of the CRYPTO 2010 paper 10.1007/978-3-642-14623-7_21 that the Attack exhibit cites."
+    },
+    {
+      "doi": "10.1007/s00145-016-9240-x",
+      "title": "Integral Cryptanalysis on Full MISTY1",
+      "authors": [
+        "Yosuke Todo"
+      ],
+      "year": 2017,
+      "publisher": "Springer Science+Business Media",
+      "venue": "Journal of Cryptology",
+      "pages": "920–959",
+      "catalogId": "CL9789",
+      "catalogRowAtCheck": {
+        "id": "CL9789",
+        "year": "2015",
+        "title": "Integral Cryptanalysis on Full MISTY1",
+        "firstAuthor": "Yosuke Todo"
+      },
+      "citation": "Yosuke Todo. Integral Cryptanalysis on Full MISTY1. Journal of Cryptology 30(3), pp. 920–959, 2017.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/s00145-016-9240-x",
+      "volume": "30",
+      "issue": "3",
+      "yearNote": "OpenAlex gives publication_date 2016-08-25 (online first) and the catalog row records 2015, the year of the CRYPTO 2015 paper 10.1007/978-3-662-47989-6_20 that the Attack exhibit cites; the citation uses the year of volume 30, issue 3."
     }
   ]
 }
