@@ -109,6 +109,7 @@ export function renderAttackPane(root: HTMLElement): void {
           <code id="misty-observed"></code>
           <p id="misty-attack-verdict"></p>
         </article>
+        <p class="control-note" id="control-note">These plaintexts were picked because they work for KASUMI. A random plaintext gives a match in KASUMI only about once in 2<sup>14</sup> tries. So one miss in MISTY1 is an illustration, not evidence that MISTY1 resists the attack.</p>
       </section>
 
       <aside class="honesty-panel" id="negative-claim" aria-labelledby="honesty-title">
@@ -128,9 +129,9 @@ export function renderAttackPane(root: HTMLElement): void {
     <p class="complexity-note">These are the reported full eight-round key-recovery costs. This browser runs only the seven-round distinguisher above, not the full recovery.</p>
 
     <section class="later-result" aria-labelledby="later-result-title">
-      <p class="eyebrow">LATER RESULT &middot; CRYPTO 2015</p>
-      <h3 id="later-result-title">A theoretical result on full-round MISTY1</h3>
-      <p>Yosuke Todo used the division property in an integral attack requiring 2<sup>63.58</sup> chosen plaintexts and about 2<sup>121</sup> work. It breaks the full cipher academically; it is not a practical attack.</p>
+      <p class="eyebrow">LATER RESULTS &middot; CRYPTO 2015 AND 2016</p>
+      <h3 id="later-result-title">Theoretical results on full-round MISTY1</h3>
+      <p>Yosuke Todo used the division property in an integral attack requiring 2<sup>63.58</sup> chosen plaintexts and about 2<sup>121</sup> work. One year later, Achiya Bar-On and Nathan Keller lowered the work to about 2<sup>69.5</sup> encryptions, but their attack needs the full codebook of 2<sup>64</sup> blocks. Both attacks break the full cipher academically. Neither is practical.</p>
     </section>
 
     <details class="source-note attack-sources">
@@ -140,6 +141,7 @@ export function renderAttackPane(root: HTMLElement): void {
         <li><a href="https://www.3gpp.org/ftp/Specs/archive/35_series/35.202/" target="_blank" rel="noopener">3GPP TS 35.202</a> and <a href="https://www.3gpp.org/ftp/Specs/archive/35_series/35.203/" target="_blank" rel="noopener">TS 35.203</a>: KASUMI and implementors' test data.</li>
         <li><a href="https://doi.org/10.1007/978-3-642-14623-7_21" target="_blank" rel="noopener">Dunkelman, Keller, Shamir, CRYPTO 2010</a>: seven-round probability 2<sup>-14</sup> and full key recovery.</li>
         <li><a href="https://doi.org/10.1007/978-3-662-47989-6_20" target="_blank" rel="noopener">Todo, CRYPTO 2015</a>: integral cryptanalysis of full MISTY1.</li>
+        <li><a href="https://doi.org/10.1007/978-3-662-53018-4_16" target="_blank" rel="noopener">Bar-On, Keller, CRYPTO 2016</a>: a 2<sup>70</sup> attack on full MISTY1.</li>
       </ul>
     </details>
   `

@@ -70,3 +70,10 @@ test('hidden tabpanels stay hidden until their real tabs are selected', async ({
   await expect(page.locator('#panel-ciphers')).toBeHidden()
   await expect(page.locator('#panel-diff')).toBeVisible()
 })
+
+test('one control miss is not presented as evidence, and both full-round MISTY1 attacks are named', async ({ page }) => {
+  await page.getByRole('tab', { name: 'The Attack' }).click()
+  await expect(page.locator('#attack-results #control-note')).toContainText('not evidence that MISTY1 resists the attack')
+  await expect(page.locator('.later-result')).toContainText('about 269.5 encryptions')
+  await expect(page.locator('.later-result')).toContainText('Neither is practical')
+})

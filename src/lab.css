@@ -234,6 +234,7 @@ body {
 .attack-result span { color: var(--text-dim); font-size: .72rem; }
 .attack-result code { color: var(--text); font-size: .75rem; overflow-wrap: anywhere; }
 .attack-result p { margin: 0; font-weight: 700; }
+.control-note { margin: .7rem 0 0; color: var(--text-dim); font-size: .82rem; }
 .alarm-result { border-color: var(--alarm); background: var(--alarm-bg); color: #ffd29a; }
 .safe-result { border-color: var(--ok); background: var(--ok-bg); color: #a0ecc4; }
 .honesty-panel { border-top-color: var(--bad); background: var(--bad-bg); }

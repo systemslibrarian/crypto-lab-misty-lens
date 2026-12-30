@@ -16,9 +16,9 @@ The security model matters: the 2010 attack requires access to encryptions and d
 
 1. **The Two Ciphers** — Encrypt or decrypt one 64-bit block under one 128-bit key with both real implementations. Runtime badges execute 2 RFC 2994 MISTY1 vectors and 4 TS 35.203 KASUMI vectors, including the 50-iteration set.
 2. **The Diff** — Inspect aligned MISTY1 and KASUMI structures. Selecting the key schedule, FI, or FL highlights both versions and explains what changed and how it contributes to the lost security argument.
-3. **The Attack** — Run the CRYPTO 2010 adaptive quartet over rounds 1–7 with four related keys. KASUMI produces the predicted difference while the MISTY1 control does not. Breaking one bit of the key relation rejects the input and retires the verdict.
+3. **The Attack** — Run the CRYPTO 2010 adaptive quartet over rounds 1–7 with four related keys. KASUMI produces the predicted difference while the MISTY1 control does not. The plaintexts were picked because they work for KASUMI, where a random one matches only about once in 2^14 tries, so the single MISTY1 miss is an illustration and not evidence of resistance. Breaking one bit of the key relation rejects the input and retires the verdict.
 4. **Honesty panel** — Keeps the successful distinguisher beside the limitation: related keys are required, and this is not a live-call break.
-5. **Later result** — Records Todo's CRYPTO 2015 integral attack on full MISTY1 as a theoretical result requiring nearly the full codebook.
+5. **Later results** — Records two theoretical attacks on full MISTY1: Todo's CRYPTO 2015 integral attack (2^63.58 chosen plaintexts, about 2^121 work) and Bar-On and Keller's [CRYPTO 2016 attack](https://doi.org/10.1007/978-3-662-53018-4_16) (the full codebook, about 2^69.5 encryptions).
 
 ## When to Use It
 
